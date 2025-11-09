@@ -1,0 +1,19 @@
+graphhopper:
+  datareader.file: india-latest.osm.pbf
+  graph.location: graph-cache
+
+  profiles:
+    - name: foot
+      vehicle: foot
+      weighting: fastest
+      turn_costs: false
+
+  profile.default: foot
+
+  graph.flag_encoders: foot
+
+  routing.ch.disabling_allowed: true
+  routing.lm.disabling_allowed: true
+  prepare.ch.weightings: no
+  prepare.lm.weightings: no
+
